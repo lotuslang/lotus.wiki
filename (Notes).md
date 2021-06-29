@@ -14,6 +14,9 @@ Example :
    public class Parser<T> where T is INode {
       public static readonly T Default => T.NULL;
    }
+   ```
 
+   ```csharp
+   // @SomeFile.cs
    public void GetNullOf<T>(T t) => t.NULL;
    ```
