@@ -58,6 +58,6 @@ var text = printer.Print(stmt);
 
 What keywords should we choose to indicate contra- and co-variance ?
 
-- `in` and `out` seem like pretty good choice for the *effect* of variance, **but** they don't give much clue as to which classes are allowed and how you're supposed to use the type
+- `in` and `out` seem like pretty good choice for the *effect* and *purpose* of variance, **but** they don't give much clue as to which classes are allowed and how you're supposed to use the type
 
 - `child`/`derives` and `parent`/`bases` *kinda* give more of a clue as to which classes you can use, i.e. with `IFoo<child T>` you can use any class that is derived from T, and with `IFoo<parent T>`, you can use any class that is a base for T. **However**, they don't really help figuring out which one to use for input and output
