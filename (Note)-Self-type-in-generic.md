@@ -18,7 +18,7 @@ This is simply *syntax sugar*. Therefore, when using that feature, you need to b
 
 ### Order of generic parameters
 
-Self-typed generic parameters must be the first in the generic parameter declaration list ; ***[Is this really useful ? As long as we take care of conflicts]***
+Self-typed generic parameters must be the first in the generic parameter declaration list ***[Is this really useful ? As long as we take care of conflicts]***
 
 ### Conflicts
 
