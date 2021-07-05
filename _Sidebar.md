@@ -11,7 +11,7 @@
 
 - [[Const members of generic types]]
 - [[Init properties]]
-- [[Self type in generics]]
+- [[Self type in generic]]
 
 ## Notes
 
