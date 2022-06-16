@@ -12,6 +12,7 @@
 - [[Const members of generic types]]
 - [[Init properties]]
 - [[Self type in generic]]
+- [[Enums and ADUs]]
 
 ## Notes
 
