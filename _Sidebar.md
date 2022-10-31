@@ -18,3 +18,4 @@
 
 - [[On constants]]
 - [[On Covariance and contra variance]]
+- [[On (im)mutability scoping]]
