@@ -6,7 +6,7 @@ At a glance, it might seem that, if a function declares that it won't mutate a p
 
 Let's just write a small program that prints a growing list of numbers, and we'll work from there.
 
-```rust
+```js
 var arr = int[]; // arr is a reference to a mutable obj at addr 0xABCD
 
 for (int i = 0, i < 10, i++) {
@@ -26,7 +26,7 @@ So far, so good; `print` takes a reference to an immutable object and throws it 
 
 However, what if we wanted to replace that simple 'print' call with a function that stores it for later (`add_to_log`) and only prints it when asked to (`flush_log`) ? As long as `add_to_log` never mutates its parameter, that should have exactly the same end effect as before, right?
  
-```rust
+```js
 var arr = int[]; // arr is a reference to a mutable obj at addr 0xABCD
 
 for (int i = 0, i < 10, i++) {
@@ -56,7 +56,7 @@ Uhm.
 The problem, as you probably guessed, is that for `add_to_log` to work properly the parameter needs to *actually* be immutable. We therefore need a way for the caller to promise `add_to_log` it won't modify the value its passed after the call.
 
 One way to do that would be through cloning: 
-```rust
+```js
 // copies the content of `arr` (at 0xABCD) to e.g. 0x1234,
 // and passes a ref to the new array as an immutable obj
 add_to_log(arr.clone()); // todo(syntax): why not have a shorthand/syntax sugar/operator (?) like `new arr` for cloning 
@@ -72,7 +72,7 @@ However, if we suddenly only needed to print the list *after* the loop, it would
 
 Here's an example:
 
-```rust
+```js
 var arr = int[]; // arr is a reference to a mutable obj at addr 0xABCD
 
 for (int i = 0, i < 10, i++) {
