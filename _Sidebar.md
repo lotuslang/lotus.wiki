@@ -13,6 +13,7 @@
 - [[Init properties]]
 - [[Self type in generic]]
 - [[Enums and ADUs]]
+- [[Array literals]]
 
 ## Notes
 
