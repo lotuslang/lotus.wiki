@@ -1,6 +1,6 @@
 # DISCLAIMER ⚠️
 
-Those notes are basically forever outdated, and don't reflect either the current or future features of lotus. They're mostly meant to be about my exploration of programming languages.
+Those notes are basically forever outdated, and may not reflect the current or planned features of lotus. They're mostly meant to be about my exploration of programming languages.
 
 # What is this wiki for ?
 
