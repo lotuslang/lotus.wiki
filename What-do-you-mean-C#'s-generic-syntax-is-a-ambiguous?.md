@@ -24,7 +24,7 @@ impl From|T| for Stuff|T, U| {}
 Pros:
   - Mostly unused
   - Short
-  - Visible but not visually overpowering
+  - Not visually overpowering
 
 Cons:
   - Can be hard to scope visually when nested
@@ -73,6 +73,7 @@ impl From[T] for Stuff[T, U] {}
 Pros:
   - Best ratio of clarity/visibility
   - Similar to the `Foo<T>` notation
+  - IDEs will complete the opening the '[' with ']' automatically
   - I just like it :)
 
 Cons:
@@ -90,7 +91,47 @@ by using a marker character right after the type name, like `!` or `'`.
 
 This was one of my first ideas, but I'm afraid it might be a bit heavy. It can also
 be pretty challenging to find a character that wouldn't clash with *any* other
-syntax
+construct in the language. For example, `Foo!` means "unwrap variable Foo",
+while `Foo!<T>` means "Type Foo with type arg T." However, I'm afraid this is the
+route we'll have to go down, since the above proposals all have some pretty heavy
+drawbacks.
+
+### Bang + Classic
+```rust
+let l: List!<int> = Foo();
+
+let d = Dict!<string, string>();
+
+func allEqual!<T>(ICollection!<T> coll): bool {}
+
+impl From!<T> for Stuff!<T, U> {}
+```
+
+### Quote + Classic
+
+```rust
+let l: List'<int> = Foo();
+
+let d = Dict'<string, string>();
+
+func allEqual'<T>(ICollection'<T> coll): bool {}
+
+impl From'<T> for Stuff'<T, U> {}
+```
+
+### Quote + Bracket
+
+> Trust me, bang+bracket is just ugly
+
+```rust
+let l: List'[int] = Foo();
+
+let d = Dict'[string, string]();
+
+func allEqual'[T](ICollection'[T] coll): bool {}
+
+impl From'[T] for Stuff'[T, U] {}
+```
 
 # Ramblings
 So, it turns out, I'm a bit dumb.
