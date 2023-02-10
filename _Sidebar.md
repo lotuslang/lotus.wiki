@@ -14,6 +14,7 @@
 - [[Self type in generic]]
 - [[Enums and ADUs]]
 - [[Array literals]]
+- [[What do you mean C#'s generic syntax is a ambiguous?]]
 
 ## Notes
 
