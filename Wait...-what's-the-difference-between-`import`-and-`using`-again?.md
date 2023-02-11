@@ -56,21 +56,21 @@ Cons:
 
 ## `using` is qualifying, `import` isn't
   - `using std.console` -> `console.readKey()`
-  - `import readKey from std.console` -> `readKey()`
+  - `import HashMap from std.collections` ->
+    `new HashMap<int, string>()`
 
 Pros:
   - Ambivalent, since you could technically write `import console
-    from std`
-  - ...but you can also write `import HashMap from std` to use that
-    type directly
+    from std` to import all the functions into the scope, or just
+    `import readKey from std.console` to import a common function
 
 Cons:
   - Requires specifying every type you want to import into the current
-    scope, which can become quite annoying hold back API discovery
+    scope, which can become quite annoying and hold back API discovery
     a lot
   - The choice/difference between the two can be pretty confusing for
     new users
-  - Library authors have pretty little control
+  - Library authors have relatively little control
 
 ## `using` for packages, `import` for namespaces
 > Need to explore this one further, it's not really clear in my mind,
