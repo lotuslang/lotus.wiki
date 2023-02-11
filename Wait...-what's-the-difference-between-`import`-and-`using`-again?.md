@@ -2,9 +2,9 @@ So, uh, I guess this is what happens when you rush out top-level
 parsing and then don't work on your language project for months.
 
 Anyway, on the bright side, this has made me realize something:
-I would never write a `using statement` if it actually worked
+I would never write a `using` statement if it actually worked
 like [the one message about it in the codebase says it does](https://github.com/lotuslang/lotus/blob/f1904d38857b67dff385d2d81ebacdd37f453e8e/src/Compiler/Syntax/Parslets/TopLevelParslets/ImportParslet.cs#L73-L80). Given that, in lotus's current state, namespaces
-can contain all kinds of stuff, doing `using foobar` would add
+can contain all kinds of stuff, doing `using foobar;` would add
 a lot of functions to the current score, completely polluting it.
 
 > So, why not just remove `using` and only use `import`?
