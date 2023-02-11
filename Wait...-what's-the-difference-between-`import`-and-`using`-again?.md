@@ -40,7 +40,7 @@ Here are a few ways we could make it work nicely along the scoped/not-scoped
 > ```
 > import { readKey, readLine } from std.console;
 > using { console, fmt } from std;
-> import { HashMap, }
+> import { HashMap, StringBuilder };
 > ```
 
 ## The One to Rule Them All
