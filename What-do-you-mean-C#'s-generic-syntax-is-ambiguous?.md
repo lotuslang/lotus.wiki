@@ -84,6 +84,24 @@ Cons:
          or to a variable, which can become pretty taxing or challenging in some
          situations
 
+## Parentheses `Foo(T)` (#4)
+
+```rust
+let l: List(int) = Foo();
+
+let d = Dict(string, string)();
+
+func allEqual(T)(ICollection(T) coll): bool {}
+
+impl From(T) for Stuff(T, U) {}
+```
+
+Pros:
+  - 
+
+Cons:
+  - 
+
 ## Alternative: marker character (`Foo!<T>` or `Foo'[T]`)
 
 The clash in proposal #3 or the ambiguity in the original syntax could be resolved
